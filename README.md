@@ -2,6 +2,14 @@
 [![Docker Image Size (latest semver)](https://img.shields.io/docker/image-size/futureys/claude-code-playwright-python)](https://hub.docker.com/r/futureys/claude-code-playwright-python/dockerfile)
 [![Dependabot](https://flat.badgen.net/github/dependabot/yukihiko-shinoda/dockerfile-claude-code-playwright-python?icon=dependabot)](https://github.com/yukihiko-shinoda/dockerfile-claude-code-playwright-python/security/dependabot)
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+>
+> This project has moved to [dockerfile-claude-code-python-development](https://github.com/yukihiko-shinoda/dockerfile-claude-code-python-development).
+> The [`futureys/claude-code-playwright-python`](https://hub.docker.com/r/futureys/claude-code-playwright-python) image
+> continues to be built and published from that repository, so you can keep using the same image name.
+> Please open issues and pull requests there.
+
 # Quick reference
 
 - **Reference materials**:
